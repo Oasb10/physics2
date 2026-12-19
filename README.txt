@@ -1,0 +1,1 @@
+Upload index.html and .nojekyll to the root of your GitHub Pages repository. Set Settings > Pages > Deploy from a branch > main > /(root). This is the reviewed Physics 2 reference version. Check scientific distractors before student use.
